@@ -10,7 +10,7 @@
     <a href="https://www.linkedin.com/in/ushasreejakilinki">LinkedIn</a> •
     <a href="https://github.com/ushajaki-u/UshasreeJakilinki_UMICH">UMich Showcase</a> •
     <a href="https://github.com/auj012/Ushasree_Jakilinki-ai-portfolio">Extended AI Portfolio</a> •
-    <a href="mailto:auj012@gmail.com">Email</a>
+    <a href="mailto:ushajaki@umich.edu">Email</a>
   </p>
 </div>
 
