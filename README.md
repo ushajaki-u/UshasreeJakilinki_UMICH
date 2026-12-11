@@ -1,6 +1,10 @@
-<div align="center">
-  <img src="./chibis/UshaSnowMain.png" alt="Ushasree Jakilinki - Applied AI & Principal Software Engineer" width="540" />
+![Ushasree Jakilinki - Applied AI & Principal Software Engineer](chibis/UshaSnowMain.png)
 
+# Hi, I'm Ushasree Jakilinki 👋
+**Applied AI & Principal Software Engineer**  
+*Problem First. AI Second. • Evaluation & Guardrails Built In • Healthcare & Social Good*
+
+[LinkedIn](https://www.linkedin.com/in/ushasreejakilinki) • [UMich Showcase](https://github.com/ushajaki-u/UshasreeJakilinki_UMICH) • [Extended AI Portfolio](https://github.com/auj012/Ushasree_Jakilinki-ai-portfolio) • [Email](mailto:auj012@gmail.com)
   <h1>Hi, I'm Ushasree Jakilinki 👋</h1>
   <p>
     <strong>Applied AI & Principal Software Engineer</strong><br/>
