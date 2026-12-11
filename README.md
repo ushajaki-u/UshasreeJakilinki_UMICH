@@ -1,4 +1,4 @@
-![Ushasree Jakilinki - Applied AI & Principal Software Engineer](chibis/UshaSnowMain.png)
+![Ushasree Jakilinki - Applied AI & Principal Software Engineer](chibis/UshaSnowMain_UMich.png)
 
 
   <h1>Hi, I'm Ushasree Jakilinki 👋</h1>
